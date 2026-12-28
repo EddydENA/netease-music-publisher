@@ -1,0 +1,8 @@
+# 敏感会话凭证与本地运行产物
+auth_*.json
+*.tmp
+.gui_state.json
+config.json
+__pycache__/
+*.py[cod]
+*.log
