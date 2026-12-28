@@ -1,5 +1,7 @@
 # 网易云音乐人批量上传工具（netease-music-publisher）
 
+> **使用前提**：本工具仅负责已入驻账号的作品预检与批量上传，**网易云音乐人身份需要自行注册与认证**。请先前往网易云音乐人开放平台（`https://music.163.com/st/musician`）完成入驻后再使用本工具。
+
 参照 [EddydENA/fanqie-publisher](https://github.com/EddydENA/fanqie-publisher) 的架构设计：**Playwright 原生上传 + GUI/CLI 共用核心引擎 + 发前本地质检 + 发后平台对账 + 多账号会话隔离**，彻底摆脱 Chrome 扩展 `file_access_denied` 文件上传权限限制。
 
 ## 核心特点
